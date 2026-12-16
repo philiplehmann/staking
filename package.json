@@ -27,7 +27,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.10",
     "@types/node": "^26.0.0",
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "typescript": "^7.0.0"
   },
   "engines": {
