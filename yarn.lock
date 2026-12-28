@@ -400,9 +400,9 @@ __metadata:
   linkType: hard
 
 "@fontsource/roboto@npm:^6.0.0":
-  version: 6.0.0
-  resolution: "@fontsource/roboto@npm:6.0.0"
-  checksum: 10c0/d474d9508f4219a18323f1dc8dcdf87dd07cba1a22e05d4b144c3da576c5a379f11aaec838a306fad6d1b43b0313b8f909d5b3558de7cdfa4b4d6ea3b6e637d8
+  version: 6.0.1
+  resolution: "@fontsource/roboto@npm:6.0.1"
+  checksum: 10c0/de87fe0fe73418f54970d83d66101873e5f9eef4e80eea547acac38731eeb474b1266e2a4f6fe64fa9d6ed3e69ffc47ab9e6769a102378b2ac7cd0b5219a5c68
   languageName: node
   linkType: hard
 
